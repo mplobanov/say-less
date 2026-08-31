@@ -1,0 +1,16 @@
+# Исходные материалы книги не должны попадать в репозиторий
+*.pdf
+*.epub
+*.mobi
+*.azw
+*.azw3
+*.doc
+*.docx
+*.rtf
+full_text.txt
+source/
+sources/
+extracted/
+
+# Системные файлы
+.DS_Store
